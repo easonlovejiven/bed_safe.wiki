@@ -5,8 +5,9 @@ map简介写法和语义分析:
 ```ruby
 array.map(&:upcase) 等价于 array.map do{|name| name.upcase} 
 ```
-从字面意思可以看出&:相当于数组里的每个元素。如果想深究一下&:到底在整个过程起的什么作用
-看看这哥们儿的总结http://www.jb51.net/article/57124.htm
+从字面意思可以看出&:相当于数组里的每个元素。
+####如果想深究一下&:到底在整个过程起的什么作用看看这哥们儿的总结:####
+http://www.jb51.net/article/57124.htm
 ###Each###
 常用做普通数组的循环操作，也可以对循环的元素进行表达式操作(不过有对每个元素操作的需求建议还是用map)，原数组不会改变，返回的是原始数组
 如果只是纯粹的遍历数组，显示元素each绝对是首选
@@ -58,4 +59,4 @@ false=>["liyulong"], true=>["chenxiao", "chenmin", "chensiheng", "xiaochen”]
 有对特定代码进行N次操作的需求建议使用times
 ```ruby
 10.times{p “code”}
-ruby
+```
