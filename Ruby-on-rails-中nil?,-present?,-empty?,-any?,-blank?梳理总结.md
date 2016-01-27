@@ -5,8 +5,11 @@
 ####present? 和 blank?判断结果是相反的####
 
 ##代码演示：##
+
+```Ruby
 (1) “”.nil? => false; false.nil? => false; nil.nil? => true; [].nil? => false; {}.nil? => false; 0.nil? => false
 (2)””.present? => false; false.present? => false; nil.present? => false; {}.present? => false; [].present? => false; 0.present? => true
 (3)””.empty? => true; {}.empty? => true; [].empty? => true; false.empty? => error; nil.empty? => error; 0.empty? => true
 (4)””.any? => error; {}.any? => false; [].any? => false; false.any? => error; nil.any? => error; 0.any? => error 
 (5)””.blank? => true; nil.blank? => true; false.blank? => true; [].blank? => true; {}.blank? => true; 0.blank? => false
+```
