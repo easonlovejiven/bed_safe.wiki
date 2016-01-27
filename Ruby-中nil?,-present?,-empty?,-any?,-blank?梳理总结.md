@@ -1,4 +1,4 @@
-##nil?, empty?是ruby的方法 any?, blank?是rails的方法##
+###nil?, empty?是ruby的方法 any?, blank?是rails的方法###
 nil? 用来判断对象是否存在
 empty?和any? 一般用来判断数组和Hash或者对象集合，不同的是两个方法的判断结果是相反的；比如字符串是否为空串，数组Hash里边儿是否有值，其实简单可以理解成判断对象长度是否为0
 blank? 相当于同时满足nil?和empty?
