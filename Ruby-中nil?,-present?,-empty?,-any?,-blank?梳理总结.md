@@ -4,7 +4,7 @@
 ####blank? 相当于同时满足nil?和empty?####
 ####present? 和 blank?判断结果是相反的####
 
-代码演示：
+##代码演示：##
 (1) “”.nil? => false; false.nil? => false; nil.nil? => true; [].nil? => false; {}.nil? => false; 0.nil? => false
 (2)””.present? => false; false.present? => false; nil.present? => false; {}.present? => false; [].present? => false; 0.present? => true
 (3)””.empty? => true; {}.empty? => true; [].empty? => true; false.empty? => error; nil.empty? => error; 0.empty? => true
